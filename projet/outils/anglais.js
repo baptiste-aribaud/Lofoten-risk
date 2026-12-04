@@ -98,7 +98,7 @@ wTop('risk.html', useEn(page(readTop('risque.html'), dict('page_rapport.json'), 
   [/<\/b> :/g, '</b>:'],
 ])));
 wTop('map.html', useEn(page(readTop('index.html'), dict('page_carte.json'), 'index.html', [
-  ['content="https://baptistearibaud88-collab.github.io/Lofoten-risk/"', 'content="https://baptistearibaud88-collab.github.io/Lofoten-risk/map.html"'],
+  ['content="https://baptiste-aribaud.github.io/Lofoten-risk/"', 'content="https://baptiste-aribaud.github.io/Lofoten-risk/map.html"'],
 ])));
 
 module.exports = { script, missing };

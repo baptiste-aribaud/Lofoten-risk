@@ -12,9 +12,9 @@ I planned this trek, walked it, then analysed its data with the tools of financi
 
 | | |
 |---|---|
-| **3D map** | [English](https://baptistearibaud88-collab.github.io/Lofoten-risk/map.html) · [Français](https://baptistearibaud88-collab.github.io/Lofoten-risk/) |
-| **Risk analysis report** | [English](https://baptistearibaud88-collab.github.io/Lofoten-risk/risk.html) · [Français](https://baptistearibaud88-collab.github.io/Lofoten-risk/risque.html) |
-| **The film** | [Watch the film (2 min 13)](https://baptistearibaud88-collab.github.io/Lofoten-risk/projet/video/) — shot on a GoPro HERO13 Black |
+| **3D map** | [English](https://baptiste-aribaud.github.io/Lofoten-risk/map.html) · [Français](https://baptiste-aribaud.github.io/Lofoten-risk/) |
+| **Risk analysis report** | [English](https://baptiste-aribaud.github.io/Lofoten-risk/risk.html) · [Français](https://baptiste-aribaud.github.io/Lofoten-risk/risque.html) |
+| **The film** | [Watch the film (2 min 13)](https://baptiste-aribaud.github.io/Lofoten-risk/projet/video/) — shot on a GoPro HERO13 Black |
 
 ## The 3D map
 

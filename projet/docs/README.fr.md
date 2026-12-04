@@ -12,9 +12,9 @@ J'ai organisé ce trek, je l'ai marché, puis j'en ai analysé les données avec
 
 | | |
 |---|---|
-| **Carte 3D** | [baptistearibaud88-collab.github.io/Lofoten-risk](https://baptistearibaud88-collab.github.io/Lofoten-risk/) |
-| **Rapport d'analyse de risque** | [baptistearibaud88-collab.github.io/Lofoten-risk/risque.html](https://baptistearibaud88-collab.github.io/Lofoten-risk/risque.html) |
-| **Le film** | [Regarder le film (2 min 13)](https://baptistearibaud88-collab.github.io/Lofoten-risk/projet/video/) — tournage GoPro HERO13 Black |
+| **Carte 3D** | [baptiste-aribaud.github.io/Lofoten-risk](https://baptiste-aribaud.github.io/Lofoten-risk/) |
+| **Rapport d'analyse de risque** | [baptiste-aribaud.github.io/Lofoten-risk/risque.html](https://baptiste-aribaud.github.io/Lofoten-risk/risque.html) |
+| **Le film** | [Regarder le film (2 min 13)](https://baptiste-aribaud.github.io/Lofoten-risk/projet/video/) — tournage GoPro HERO13 Black |
 
 ## La carte 3D
 

@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "description": "Statistical data analysis and risk modelling of a 9-day solo traverse of the Lofoten Islands",
-  "homepage": "https://baptistearibaud88-collab.github.io/Lofoten-risk/",
-  "repository": "github:baptistearibaud88-collab/Lofoten-risk",
+  "homepage": "https://baptiste-aribaud.github.io/Lofoten-risk/",
+  "repository": "github:baptiste-aribaud/Lofoten-risk",
   "author": "Baptiste Aribaud",
   "license": "MIT",
   "scripts": {
